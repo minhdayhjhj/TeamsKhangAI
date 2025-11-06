@@ -1,0 +1,7 @@
+{
+  "name": "KhangDevx AI",
+  "description": "A powerful multi-domain AI assistant featuring an advanced chatbot, an integrated AI-powered IDE, a creative image generation studio, and file-based knowledge integration. Created by Khang Devx, Nam Nguyễn, Tài Nguyễn, Phạm Đức, and Mạnh Tuyến.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
